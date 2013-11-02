@@ -1,0 +1,3 @@
+- Complete [Commit checklist](Commit-checklist)
+- add a tag with the new release number (git tag x.x.x, git push --tags)
+- pub publish
