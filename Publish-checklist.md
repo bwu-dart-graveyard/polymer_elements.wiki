@@ -1,3 +1,4 @@
+- Check that the README.md is up to date (Current development status requires Dart SDK build 29720 (0.8.9))
 - Complete [Commit checklist](Commit-checklist)
 - add a tag with the new release number (git tag x.x.x, git push --tags)
 - pub publish
