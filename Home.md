@@ -2,4 +2,4 @@ Welcome to the polymer_elements wiki!
 
 - [Commit checklist](Commit-checklist)
 - [Publish checklist](Publish-checklist)
-- [Code conventsions](Code-conventsions)
+- [Code conventions](Code-conventions)
