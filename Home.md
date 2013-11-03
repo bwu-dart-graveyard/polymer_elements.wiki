@@ -1,4 +1,4 @@
-Welcome to the polymer_elements wiki!
+Welcome to the polymer_elements and polymer_ui_elements wiki!
 
 - [Commit checklist](./wiki/Commit-checklist)
 - [Publish checklist](./wiki/Publish-checklist)
