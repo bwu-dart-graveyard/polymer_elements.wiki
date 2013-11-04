@@ -4,3 +4,4 @@ Welcome to the polymer_elements and polymer_ui_elements wiki!
 - [Publish checklist](./wiki/Publish-checklist)
 - [Update online documentation](./wiki/Update-online-documentation)
 - [Code conventions](./wiki/Code-conventions)
+- [Github tips](./wiki/Github-tips)
