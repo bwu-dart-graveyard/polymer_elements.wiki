@@ -1,4 +1,6 @@
 ```sh
+#!/bin/bash
+
 git clone git@github.com:Polymer/polymer-elements.git
 git clone git@github.com:Polymer/polymer-ajax.git
 git clone git@github.com:Polymer/polymer-anchor-point.git
