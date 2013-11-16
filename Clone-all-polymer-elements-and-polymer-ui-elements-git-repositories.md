@@ -1,3 +1,4 @@
+```sh
 git clone git@github.com:Polymer/polymer-elements.git
 git clone git@github.com:Polymer/polymer-ajax.git
 git clone git@github.com:Polymer/polymer-anchor-point.git
@@ -50,3 +51,4 @@ git clone git@github.com:Polymer/polymer-ui-tabs.git
 git clone git@github.com:Polymer/polymer-ui-theme-aware.git
 git clone git@github.com:Polymer/polymer-ui-toggle-button.git
 git clone git@github.com:Polymer/polymer-ui-toolbar.git
+```
