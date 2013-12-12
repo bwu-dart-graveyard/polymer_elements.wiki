@@ -1,4 +1,4 @@
-1. ensure that entry_points in pubspec.yaml and build.dart are up-to-date
+1. (ensure that entry_points in pubspec.yaml and build.dart are up-to-date) obsolete
 1. remove/revert path/git dependencies to package dependencies in pubspec.yaml
 1. commit all relevant changes
 1. merge/rebase all relevant changes to master
