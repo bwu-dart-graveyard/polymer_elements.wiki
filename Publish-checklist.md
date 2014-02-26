@@ -7,7 +7,6 @@
 - check all open issues are still relevant
 - move all open issues from milestone _current_ to _next_
 - rename milestones
-  - _current_ to x.x.x (published package version)
-  - close milestone _current_
+  - _current_ to x.x.x (published package version) and close the milestone
   - _next_ to _current_
 - create new milestone _next_
