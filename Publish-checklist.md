@@ -4,8 +4,10 @@
 - add a tag with the new release number (git tag x.x.x, git push --tags)
 - pub publish
 - increment version in pubspec.yaml
-- move issues from milestone _current_ to _next_
+- check all open issues are still relevant
+- move all open issues from milestone _current_ to _next_
 - rename milestones
   - _current_ to x.x.x (published package version)
+  - close milestone _current_
   - _next_ to _current_
 - create new milestone _next_
