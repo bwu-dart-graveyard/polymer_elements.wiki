@@ -1,12 +1,13 @@
 - Check that the README.md is up to date (Current development status requires Dart SDK build 29720 (0.8.9))
 - Check that the CHANGELOG.md is up to date 
+- Remove `-dev` suffix from version in pubspec.yaml
 - Complete [Commit checklist](Commit-checklist)
-- add a tag with the new release number (git tag x.x.x, git push --tags)
-- pub publish
-- increment version in pubspec.yaml
+- add a tag with the new release number (`git tag x.x.x`, `git push --tags`)
+- `pub publish`
+- increment version in pubspec.yaml and add `-dev` suffix 
 - check all open issues are still relevant
-- move all open issues from milestone _current_ to _next_
+- move all open issues from milestone `current` to `next`
 - rename milestones
-  - _current_ to x.x.x (published package version) and close the milestone
-  - _next_ to _current_
-- create new milestone _next_
+  - `current` to x.x.x (published package version) and close the milestone
+  - `next` to `current`
+- create new milestone `next`
