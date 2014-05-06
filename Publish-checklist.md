@@ -3,6 +3,7 @@
 - Remove `-pre` suffix from version in pubspec.yaml
 - Complete [Commit checklist](Commit-checklist)
 - add a tag with the new release number (`git tag x.x.x`, `git push --tags`)
+  - remove pushed tags (`git tag -d x.x.x`, `git push origin :refs/tags/x.x.x`)
 - `pub publish`
 - increment version in pubspec.yaml and add `-dev` suffix 
 - check all open issues are still relevant
